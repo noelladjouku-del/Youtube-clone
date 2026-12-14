@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> A Butterfly Tweet</title>
+        <style>
+           .butterfly{
+             width: 60px;
+             border-radius: 30px;
+             cursor: pointer;
+           }
+
+           p{
+            display: inline-block;
+            vertical-align: top;
+            padding-left: 10px;
+            padding-bottom: 10px;
+            padding-right: 10px;
+            padding-top: 8px;
+            margin-left: 13px;
+           }
+
+           .button{
+             display: inline-block;
+             vertical-align: top;
+             border: none;
+             background-color: rgb(0, 110, 255);
+             width: 100px;
+             height: 30px;
+             border-radius: 15px;
+             color: white;
+             margin-top: 18px;
+            margin-left: 75px;
+            font-weight: bold;
+            cursor: pointer;
+            
+           }
+
+           .block{
+            vertical-align: center;
+            margin-top: 100px;
+            margin-left: 100px;
+           }
+
+           .block:hover{
+            transition: opacity 0.8;
+            border: solid;
+            border-color: white;
+            box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.15);
+           }
+        </style>
+    </head>
+    <body>
+        <div class="block">
+            <img class="butterfly" src="butterfly-1.jpg">
+            <p>What's happening ?</p>
+            <button class="button"> Tweet</button>
+        </div>
+        </body>
+</html>

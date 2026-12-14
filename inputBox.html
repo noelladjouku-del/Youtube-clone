@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            input{
+                border-color: gray;
+                box-sizing: border-box;
+            }
+            .first{
+                width: 49%;
+                height: 30px;
+                border-radius: 3px;
+                /* border-color: gray; */
+                border-width: 0.05px;
+
+            }
+            .second{
+                width: 49%;
+                border-width: 0.05px;
+                height: 30px;
+                border-radius: 3px;
+                display: inline-block;
+            }
+
+            .email{
+                width: 100%;
+                margin-top: 10px;
+                height: 30px;
+                text-align: center;
+                display: block;
+                border-radius: 5px;
+                border-width: 0.05px;
+            }
+            
+            button{
+                width: 100%;
+                margin-top: 10px;
+                height: 30px;
+                text-align: center;
+                display: block;
+                background-color: rgb(0, 106, 255);
+                color: white;
+                font-family: Arial;
+                font-weight: 60px;
+                border-radius: 5px;
+                border: none;
+                box-sizing: border-box;
+            }
+
+            button:hover{
+                cursor: pointer;
+            }
+
+            .block2{
+                margin-top: 100px;
+                width: 640px;
+                height: 130px;
+                border-width: 10px;
+                margin-left: 200px;
+                border: bold;
+                padding-left: 10px;
+                padding-bottom: 10px;
+                padding-right: 10px;
+                padding-top: 10px;
+                box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.15);
+            }
+            .block2:hover{
+                transition: opacity 0.8;
+                border: solid;
+                border-color: white;
+               
+            }
+        </style>
+    </head>
+
+    <body>
+
+        <div class="block2"> 
+
+            <div class="block1"> 
+                <input class="first" type="text" placeholder="First Name">
+                <input class="second" type="text" placeholder="Second Name">
+            </div>
+            <input class="email" type="text" placeholder="Email">
+            <button> Sign Up</button>
+        </div>
+        
+    </body>
+</html>
